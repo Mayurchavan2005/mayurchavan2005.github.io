@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <meta name="description" content="Mayur Rajaram Chavan — third-year Computer Engineering student building websites and Python tools. Based in Pune, India, looking for an internship or junior developer role." />
+<meta name="google-site-verification" content="TB3qQSWQSfIZsMOLh8OhPELdNDbPlEqSpYASCn6Y01E" />
 <link rel="icon" href="data:," />
 <title>Mayur Chavan — Portfolio</title>
 <style>
@@ -19,6 +20,7 @@
     --accent:#1d4e89;
     --accent-hover:#163d6b;
     --accent-soft:#eef3f8;
+    --badge-line:#d7e3f1;
     --tag-bg:#f1efe9;
     --tag-text:#4a4f57;
     --footer-bg:#1b1e23;
@@ -27,6 +29,7 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  img{max-width:100%}
   body{
     margin:0;
     background:var(--bg);
@@ -59,11 +62,11 @@
   nav a:hover{background:var(--tag-bg); text-decoration:none; color:var(--text)}
 
   /* Hero */
-  .hero{padding:56px 0 44px}
+  .hero{padding:48px 0 42px}
   .hero .pfp{
     width:120px; height:120px; border-radius:50%; object-fit:cover;
-    border:3px solid var(--line-strong);
-    display:block; margin:0 0 20px;
+    border:2px solid var(--line-strong);
+    display:block; margin:0 0 22px;
   }
   .hero h1{
     font-family: Georgia, "Times New Roman", serif;
@@ -71,17 +74,31 @@
     line-height:1.08; letter-spacing:-0.02em; font-weight:700;
     margin:0 0 14px;
   }
+  .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    margin:0 0 18px; padding:5px 11px;
+    border:1px solid var(--badge-line); border-radius:999px;
+    background:var(--accent-soft); color:var(--accent);
+    font-size:13px; font-weight:600; line-height:1.4;
+  }
+  .badge::before{
+    content:""; width:6px; height:6px; border-radius:50%;
+    background:var(--accent); flex:0 0 6px;
+  }
   .hero .role{
-    font-size:20px; line-height:1.45; color:var(--text); margin:0 0 18px; max-width:640px;
+    font-size:20px; line-height:1.45; color:var(--text); margin:0 0 14px; max-width:640px;
   }
   .hero .role strong{font-weight:600}
-  .hero p{color:var(--muted); max-width:640px; margin:0 0 16px}
+  .hero p{color:var(--muted); max-width:640px; margin:0 0 14px}
   .hero p:last-of-type{margin-bottom:0}
   .meta-line{
-    display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:22px; font-size:15px; color:var(--muted);
+    display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px 24px;
+    margin-top:24px; padding-top:20px; border-top:1px solid var(--line);
+    font-size:15px; color:var(--muted);
   }
-  .meta-line b{color:var(--text); font-weight:600}
-  .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px}
+  .meta-line span{min-width:0; overflow-wrap:anywhere}
+  .meta-line b{display:block; margin-bottom:1px; font-size:13px; font-weight:600; color:var(--faint)}
+  .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
   .btn{
     display:inline-flex; align-items:center; justify-content:center; min-height:44px;
     padding:10px 20px; border-radius:7px; font-size:15.5px; font-weight:600; border:1px solid transparent;
@@ -93,12 +110,12 @@
   .btn-secondary:hover{border-color:var(--text); color:var(--text)}
 
   /* Sections */
-  section{padding:40px 0; border-top:1px solid var(--line)}
+  section{padding:44px 0; border-top:1px solid var(--line)}
   section h2{
-    font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--faint);
-    font-weight:700; margin:0 0 8px;
+    font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted);
+    font-weight:700; margin:0 0 12px;
   }
-  section .section-intro{color:var(--muted); margin:0 0 26px; max-width:640px; font-size:16px}
+  section .section-intro{color:var(--muted); margin:0 0 28px; max-width:640px; font-size:16px}
 
   /* What I do */
   .do-grid{display:grid; grid-template-columns:1fr 1fr; gap:28px}
@@ -107,14 +124,14 @@
 
   /* Projects */
   .project{
-    display:grid; grid-template-columns: 1fr auto; gap:6px 24px;
-    padding:22px 0; border-top:1px solid var(--line);
+    display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px 24px; align-items:start;
+    padding:24px 0; border-top:1px solid var(--line);
   }
   .project:first-of-type{border-top:none; padding-top:6px}
   .project h3{margin:0; font-size:18.5px; line-height:1.3}
   .project h3 a{color:var(--text)}
   .project h3 a:hover{color:var(--accent); text-decoration:none}
-  .project p{margin:4px 0 0; color:var(--muted); font-size:16px; max-width:600px}
+  .project p{margin:6px 0 0; color:var(--muted); font-size:16px; max-width:600px}
   .project .side{text-align:right}
   .tag{
     display:inline-block; font-size:13px; font-weight:600; color:var(--tag-text); background:var(--tag-bg);
@@ -163,15 +180,62 @@
 
   @media (max-width:640px){
     body{font-size:16.5px}
-    .wrap{padding:0 20px}
-    .hero{padding:40px 0 36px}
+    .wrap{padding:0 18px}
+
+    /* Header stays one tidy row; the nav scrolls inside its own box */
+    .top-inner{flex-wrap:nowrap; gap:10px; padding-top:8px; padding-bottom:8px}
+    .brand{flex:0 0 auto; font-size:15px; white-space:nowrap}
+    .brand span{display:none}
+    nav{
+      flex:1 1 auto; min-width:0; flex-wrap:nowrap; overflow-x:auto;
+      -webkit-overflow-scrolling:touch; scrollbar-width:none;
+      -webkit-mask-image:linear-gradient(90deg, #000 calc(100% - 22px), transparent 100%);
+      mask-image:linear-gradient(90deg, #000 calc(100% - 22px), transparent 100%);
+    }
+    nav::-webkit-scrollbar{display:none}
+    nav a{flex:0 0 auto; min-height:44px; padding:8px 9px; font-size:14px}
+
+    .hero{padding:32px 0 30px}
+    .hero .pfp{width:88px; height:88px; margin-bottom:18px}
+    .hero h1{font-size:clamp(31px, 9vw, 40px)}
+    .badge{margin-bottom:16px; font-size:12.5px}
+    .hero .role{font-size:18px; margin-bottom:12px}
+    .hero p{margin-bottom:12px}
+    .meta-line{grid-template-columns:1fr; gap:8px; margin-top:20px; padding-top:18px}
+    .meta-line span{display:flex; align-items:baseline; gap:10px}
+    .meta-line b{flex:0 0 74px; margin:0; font-size:13px}
+    .actions{flex-direction:column; gap:10px; margin-top:24px}
+    .actions .btn{width:100%}
+
+    section{padding:32px 0}
+    section h2{margin-bottom:10px}
+    section .section-intro{margin-bottom:22px}
     .do-grid{grid-template-columns:1fr; gap:22px}
-    .project{grid-template-columns:1fr}
-    .project .side{text-align:left; display:flex; align-items:center; gap:14px; margin-top:4px}
-    .paper{padding:22px 20px}
-    section{padding:34px 0}
-    .top-inner{padding-top:10px; padding-bottom:10px}
-    nav a{padding:8px 10px}
+
+    .project{grid-template-columns:1fr; gap:0; padding:22px 0}
+    .project h3 a{display:inline-flex; align-items:center; min-height:44px}
+    .project .side{
+      display:flex; flex-direction:column; align-items:flex-start; gap:2px;
+      text-align:left; margin-top:10px;
+    }
+    .project .side br{display:none}
+    .project-link{min-height:44px; padding:8px 0; font-size:15px}
+
+    .paper{padding:22px 18px}
+    .paper h3{font-size:20px}
+    .paper-links{flex-direction:column; gap:8px}
+    .paper-links a{width:100%; min-height:44px; justify-content:center; text-align:center}
+
+    .skills li{min-height:42px; display:inline-flex; align-items:center}
+    .edu{overflow-wrap:anywhere}
+
+    .footer-inner{padding:36px 0 30px}
+    .contact-links{flex-direction:column; gap:10px}
+    .contact-links a{width:100%; justify-content:center; text-align:center; overflow-wrap:anywhere}
+    .fineprint{gap:8px; margin-top:26px}
+  }
+  @media (max-width:379px){
+    nav a{font-size:13px; padding:8px 7px}
   }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
@@ -199,6 +263,7 @@
   <div class="hero">
     <img class="pfp" src="https://github.com/Mayurchavan2005.png" alt="Mayur Rajaram Chavan" width="120" height="120" />
     <h1>Mayur Rajaram Chavan</h1>
+    <span class="badge">Open to internships &amp; junior roles</span>
     <p class="role">I build <strong>websites and Python tools for small businesses</strong>.</p>
     <p>Third-year Computer Engineering student at Jaihind College of Engineering, Pune (SPPU), learning full-stack development. I am looking for an internship or a junior developer role.</p>
     <p>Based in Pune, India, and open to work in Pune or remotely. If you need a clear, working website or a small tool that saves you time, I can build it and explain every part of it.</p>
@@ -281,12 +346,12 @@
 
     <article class="project">
       <div>
-        <h3><a href="https://muse.ai/s/trattoria-enzo-xxq6xaoxlxixd7j3/498mlB5Q3FoZfZvj_At-lgTFZ0Z_bnCSzMiG_JEfQ18" target="_blank" rel="noopener">Trattoria Enzo</a></h3>
+        <h3><a href="https://trattoria-enzo.netlify.app/" target="_blank" rel="noopener">Trattoria Enzo</a></h3>
         <p>Demo restaurant website for a fictional Italian trattoria — menu, reviews, and a table booking form.</p>
       </div>
       <div class="side">
         <span class="tag">Website demo</span><br>
-        <a class="project-link" href="https://muse.ai/s/trattoria-enzo-xxq6xaoxlxixd7j3/498mlB5Q3FoZfZvj_At-lgTFZ0Z_bnCSzMiG_JEfQ18" target="_blank" rel="noopener">View live site &rarr;</a>
+        <a class="project-link" href="https://trattoria-enzo.netlify.app/" target="_blank" rel="noopener">View live site &rarr;</a>
       </div>
     </article>
   </section>
