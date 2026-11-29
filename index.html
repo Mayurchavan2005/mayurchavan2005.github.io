@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="description" content="Mayur Rajaram Chavan — third-year Computer Engineering student building websites and Python tools for small businesses. Based in India, working with remote clients worldwide." />
+<meta name="description" content="Mayur Rajaram Chavan — third-year Computer Engineering student building websites and Python tools. Based in Pune, India, looking for an internship or junior developer role." />
 <link rel="icon" href="data:," />
 <title>Mayur Chavan — Portfolio</title>
 <style>
@@ -60,6 +60,11 @@
 
   /* Hero */
   .hero{padding:56px 0 44px}
+  .hero .pfp{
+    width:120px; height:120px; border-radius:50%; object-fit:cover;
+    border:3px solid var(--line-strong);
+    display:block; margin:0 0 20px;
+  }
   .hero h1{
     font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(38px, 6vw, 54px);
@@ -180,6 +185,7 @@
     <div class="brand">Mayur Chavan <span>— Portfolio</span></div>
     <nav aria-label="Page sections">
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#research">Research</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -191,14 +197,15 @@
 
   <!-- Intro -->
   <div class="hero">
+    <img class="pfp" src="https://github.com/Mayurchavan2005.png" alt="Mayur Rajaram Chavan" width="120" height="120" />
     <h1>Mayur Rajaram Chavan</h1>
     <p class="role">I build <strong>websites and Python tools for small businesses</strong>.</p>
-    <p>Third-year Computer Engineering student at Jaihind College of Engineering, Pune (SPPU), learning full-stack development. I am looking for freelance web work with remote clients.</p>
-    <p>Based in India, working with remote clients worldwide. If you need a clear, working website or a small tool that saves you time, I can build it and explain every part of it.</p>
+    <p>Third-year Computer Engineering student at Jaihind College of Engineering, Pune (SPPU), learning full-stack development. I am looking for an internship or a junior developer role.</p>
+    <p>Based in Pune, India, and open to work in Pune or remotely. If you need a clear, working website or a small tool that saves you time, I can build it and explain every part of it.</p>
     <div class="meta-line">
       <span><b>Location:</b> Pune, India</span>
-      <span><b>Work:</b> Remote, worldwide</span>
-      <span><b>Status:</b> Open to freelance projects</span>
+      <span><b>Work:</b> Pune or remote</span>
+      <span><b>Status:</b> Open to internships &amp; junior roles</span>
     </div>
     <div class="actions">
       <a class="btn btn-primary" href="#projects">See my projects</a>
@@ -225,7 +232,7 @@
   <!-- Projects -->
   <section id="projects" aria-labelledby="projects-heading">
     <h2 id="projects-heading">Projects</h2>
-    <p class="section-intro">Sip and Chill Cafe is live for a real cafe in Chakan, with its code on GitHub. The Python tools and the Rudra Travels site are on GitHub — open one to read what it does and how to run it. Trattoria Enzo opens as a live demo site.</p>
+    <p class="section-intro">Sip and Chill Cafe is live for a real cafe in Chakan, with its code on GitHub. The Python tools are on GitHub too — open one to read what it does and how to run it. Trattoria Enzo opens as a live demo site.</p>
 
     <article class="project">
       <div>
@@ -274,23 +281,26 @@
 
     <article class="project">
       <div>
-        <h3><a href="https://github.com/Mayurchavan2005/Rudra-Travels-Amol-Garage" target="_blank" rel="noopener">Rudra Travels &amp; Amol Garage</a></h3>
-        <p>Website for a local travel and garage business.</p>
-      </div>
-      <div class="side">
-        <span class="tag">React + Vite</span><br>
-        <a class="project-link" href="https://github.com/Mayurchavan2005/Rudra-Travels-Amol-Garage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div>
         <h3><a href="https://muse.ai/s/trattoria-enzo-xxq6xaoxlxixd7j3/498mlB5Q3FoZfZvj_At-lgTFZ0Z_bnCSzMiG_JEfQ18" target="_blank" rel="noopener">Trattoria Enzo</a></h3>
         <p>Demo restaurant website for a fictional Italian trattoria — menu, reviews, and a table booking form.</p>
       </div>
       <div class="side">
         <span class="tag">Website demo</span><br>
         <a class="project-link" href="https://muse.ai/s/trattoria-enzo-xxq6xaoxlxixd7j3/498mlB5Q3FoZfZvj_At-lgTFZ0Z_bnCSzMiG_JEfQ18" target="_blank" rel="noopener">View live site &rarr;</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience</h2>
+    <article class="project">
+      <div>
+        <h3>Manual Tester, Amazon</h3>
+        <p>Manual testing of software. Mahalunge, Pune.</p>
+      </div>
+      <div class="side">
+        <span class="tag">2023 – 2024</span>
       </div>
     </article>
   </section>
@@ -323,6 +333,7 @@
       <li>GitHub</li>
     </ul>
     <p class="edu"><b>Education:</b> B.E. Computer Engineering, third year — Jaihind College of Engineering, Pune. Affiliated to Savitribai Phule Pune University (SPPU). Currently learning full-stack development.</p>
+    <p class="edu"><b>Certification:</b> Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle, August 2025.</p>
   </section>
 
 </main>
@@ -335,6 +346,7 @@
     <div class="contact-links">
       <a class="primary" href="mailto:911mayurchavan@gmail.com">911mayurchavan@gmail.com</a>
       <a href="https://github.com/Mayurchavan2005" target="_blank" rel="noopener">github.com/Mayurchavan2005</a>
+      <a href="https://www.linkedin.com/in/mayur-chavan-07a253334/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div class="fineprint">
       <span>Mayur Rajaram Chavan — Pune, India</span>
