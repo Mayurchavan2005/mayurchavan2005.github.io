@@ -8,7 +8,7 @@
 <meta name="google-site-verification" content="TB3qQSWQSfIZsMOLh8OhPELdNDbPlEqSpYASCn6Y01E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#ffffff;
@@ -30,7 +30,7 @@
   img{max-width:100%}
   a{color:var(--ink)}
   .wrap{max-width:1120px; margin:0 auto; padding:0 24px}
-  .mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+  .mono{font-family:'Inter',-apple-system,'Segoe UI',sans-serif}
 
   /* ---------- sticky nav ---------- */
   header.top{
@@ -69,7 +69,7 @@
   .pill{
     display:inline-flex; align-items:center; gap:8px; margin:0;
     padding:7px 13px; border:1px solid var(--line); border-radius:999px;
-    font-family:'JetBrains Mono',ui-monospace,monospace;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:12px; font-weight:500; letter-spacing:.08em; color:var(--ink);
   }
   .pill .dot{width:8px; height:8px; border-radius:50%; background:var(--accent); flex:0 0 auto}
@@ -82,7 +82,6 @@
     margin:18px 0 0; font-size:clamp(19px,2.4vw,25px); line-height:1.35;
     font-weight:400; color:var(--muted); letter-spacing:-.01em; max-width:640px;
   }
-  .role em{font-family:'Playfair Display',Georgia,serif; font-style:italic; font-weight:500; color:var(--ink)}
   .intro{margin:20px 0 0; max-width:640px}
   .intro b{color:var(--ink); font-weight:600}
   .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
@@ -98,7 +97,7 @@
   .proof{
     margin-top:30px; padding-top:18px; border-top:1px solid var(--line);
     display:flex; flex-wrap:wrap; gap:8px 28px;
-    font-family:'JetBrains Mono',ui-monospace,monospace; font-size:13px; letter-spacing:.02em;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif; font-size:13px; letter-spacing:.02em;
   }
   .proof a{color:var(--ink); text-decoration:none; font-weight:500; display:inline-flex; align-items:center; min-height:44px}
   .proof a:hover{text-decoration:underline}
@@ -110,14 +109,14 @@
     object-fit:cover; border-radius:50%;
   }
   .photo figcaption{
-    margin-top:22px; font-family:'JetBrains Mono',ui-monospace,monospace;
+    margin-top:22px; font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:10.5px; letter-spacing:.1em; color:var(--muted); line-height:1.6;
   }
 
   /* ---------- sections ---------- */
   section.block{padding:56px 0; border-top:1px solid var(--line)}
   .eyebrow{
-    margin:0; font-family:'JetBrains Mono',ui-monospace,monospace;
+    margin:0; font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:13px; font-weight:500; letter-spacing:.1em; color:var(--muted);
   }
   .eyebrow .num{color:var(--accent); font-weight:600}
@@ -131,7 +130,7 @@
   /* ---------- experience (date-left rows) ---------- */
   .xp-row{display:grid; grid-template-columns:150px 1fr; gap:24px; padding:4px 0}
   .xp-date{
-    font-family:'JetBrains Mono',ui-monospace,monospace;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:13px; font-weight:500; letter-spacing:.06em; color:var(--muted);
     padding-top:4px;
   }
@@ -145,13 +144,13 @@
   .featured img{display:block; width:100%; height:auto}
   .featured-body{padding:28px 28px 26px}
   .feat-eyebrow{
-    margin:0; font-family:'JetBrains Mono',ui-monospace,monospace;
+    margin:0; font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:12.5px; font-weight:600; letter-spacing:.1em; color:var(--ink);
   }
   .feat-eyebrow .live-dot{color:var(--accent)}
   .featured h3{margin:12px 0 0; font-size:26px; font-weight:800; color:var(--ink); letter-spacing:-.02em}
   .stack{
-    margin:10px 0 0; font-family:'JetBrains Mono',ui-monospace,monospace;
+    margin:10px 0 0; font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:12.5px; letter-spacing:.08em; color:var(--muted);
   }
   .story{margin:14px 0 0; max-width:640px}
@@ -161,7 +160,7 @@
   .arrows li::before{content:"\2192  "; color:var(--ink); font-weight:600}
   .tags{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; padding:0; list-style:none}
   .tags li{
-    font-family:'JetBrains Mono',ui-monospace,monospace; font-size:12px; font-weight:500;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif; font-size:12px; font-weight:500;
     letter-spacing:.06em; color:var(--body);
     border:1px solid var(--line); border-radius:999px; padding:5px 11px; background:#fff;
   }
@@ -176,13 +175,13 @@
   }
   .proj-row:first-of-type{border-top:0}
   .proj-num{
-    font-family:'JetBrains Mono',ui-monospace,monospace;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:13px; font-weight:500; letter-spacing:.06em; color:var(--muted); padding-top:6px;
   }
   .proj-row h3{margin:0; font-size:21px; font-weight:700; color:var(--ink); letter-spacing:-.015em}
   .proj-row h3 .demo-tag{
     display:inline-block; vertical-align:middle; margin-left:8px;
-    font-family:'JetBrains Mono',ui-monospace,monospace; font-size:11px; font-weight:600;
+    font-family:'Inter',-apple-system,'Segoe UI',sans-serif; font-size:11px; font-weight:600;
     letter-spacing:.1em; color:var(--muted);
     border:1px solid var(--line); border-radius:999px; padding:3px 9px; background:#fff;
   }
@@ -195,7 +194,7 @@
   .skill-group{padding:22px 0; border-top:1px solid var(--line)}
   .skill-group:first-of-type{border-top:0}
   .skill-group h3{
-    margin:0; font-family:'JetBrains Mono',ui-monospace,monospace;
+    margin:0; font-family:'Inter',-apple-system,'Segoe UI',sans-serif;
     font-size:13px; font-weight:600; letter-spacing:.1em; color:var(--ink);
   }
   .skill-group h3 span{color:var(--muted); font-weight:500}
@@ -212,17 +211,6 @@
   .entry .links{display:flex; flex-wrap:wrap; gap:8px 24px; margin-top:14px}
   .entry .links a{font-size:15px; font-weight:600; text-decoration:none; display:inline-flex; align-items:center; min-height:44px}
   .entry .links a:hover{text-decoration:underline}
-
-  /* ---------- beyond ---------- */
-  .glance{margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 32px; max-width:720px}
-  .glance div{border-top:1px solid var(--line); padding-top:10px}
-  .glance dt{
-    font-family:'JetBrains Mono',ui-monospace,monospace;
-    font-size:12px; font-weight:500; letter-spacing:.1em; color:var(--muted);
-  }
-  .glance dd{margin:4px 0 0; font-size:15.5px; font-weight:500; color:var(--ink)}
-  .beyond-note{margin:28px 0 0; max-width:640px}
-  .beyond-note b{color:var(--ink); font-weight:600}
 
   /* ---------- contact + footer ---------- */
   .contact{padding:64px 0 56px; border-top:1px solid var(--line)}
@@ -262,7 +250,6 @@
     .featured-body{padding:22px 20px}
     .proj-row{grid-template-columns:1fr; gap:8px; padding:26px 0}
     .proj-num{padding-top:0}
-    .glance{grid-template-columns:1fr; gap:12px}
     .contact{padding:52px 0 48px}
   }
   @media (max-width:380px){
@@ -300,7 +287,7 @@
         <div class="hero-text">
           <p class="pill"><span class="dot"></span>OPEN TO INTERNSHIPS<span class="pill-loc"> &middot; PUNE, INDIA</span></p>
           <h1>Mayur<br>Chavan<span class="stop">.</span></h1>
-          <p class="role">BE Computer Engineering Student. Learning Python &amp; <em>Full Stack</em> Development.</p>
+          <p class="role">BE Computer Engineering Student. Learning Python &amp; Full Stack Development.</p>
           <p class="intro">BE Computer Engineering student at <b>Jaihind College of Engineering, Pune (SPPU)</b>, learning <b>Python</b> and <b>full-stack development</b>. I am looking for an <b>internship or a junior developer role</b>. Previously a <b>Manual Tester at Amazon (2023&ndash;2024)</b>; my <b>Sip and Chill Cafe</b> website is live for a real cafe, and my <b>research paper</b> is published in IJSRET.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#projects">View projects &darr;</a>
@@ -332,7 +319,7 @@
           <div class="xp-date">2023 &mdash; 2024</div>
           <div>
             <p class="xp-role">Manual Tester <span>&middot; Amazon, Mahalunge, Pune</span></p>
-            <p class="xp-desc"><b>Manual testing of software</b> at Amazon&rsquo;s Mahalunge, Pune site, from January 2023 to December 2024. My first job, and the reason I know how real software gets checked before it reaches users.</p>
+            <p class="xp-desc"><b>Manual testing of software</b> at Amazon&rsquo;s Mahalunge, Pune site, from January 2023 to December 2024.</p>
           </div>
         </div>
       </div>
@@ -357,12 +344,6 @@
               <li>Cart, WhatsApp ordering, customer accounts and an admin panel for the owner</li>
               <li>Menu and orders run on Supabase</li>
             </ul>
-            <ul class="tags">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>Supabase</li>
-            </ul>
             <div class="proj-links">
               <a class="live-link" href="https://sip-and-chill-cafe.netlify.app/" target="_blank" rel="noopener">Live Demo &nearr;</a>
               <a href="https://github.com/Mayurchavan2005/sip-and-chill-cafe" target="_blank" rel="noopener">GitHub &nearr;</a>
@@ -376,10 +357,6 @@
           <div>
             <h3>PC Doctor</h3>
             <p>Explains in plain English why a PC is slow, with a health score and safe cleanup.</p>
-            <ul class="arrows">
-              <li>Plain-English diagnosis of why a PC is slow</li>
-              <li>Health score and safe cleanup</li>
-            </ul>
             <ul class="tags"><li>PYTHON</li></ul>
             <div class="proj-links">
               <a href="https://github.com/Mayurchavan2005/pc-doctor" target="_blank" rel="noopener">GitHub &nearr;</a>
@@ -392,10 +369,6 @@
           <div>
             <h3>File Organizer</h3>
             <p>Sorts a messy folder into sub-folders by file type, with dry-run and undo.</p>
-            <ul class="arrows">
-              <li>Sorts a messy folder into sub-folders by file type</li>
-              <li>Dry-run and undo included</li>
-            </ul>
             <ul class="tags"><li>PYTHON</li></ul>
             <div class="proj-links">
               <a href="https://github.com/Mayurchavan2005/file-organizer" target="_blank" rel="noopener">GitHub &nearr;</a>
@@ -408,10 +381,6 @@
           <div>
             <h3>Habit Streak Tracker</h3>
             <p>Track daily habits, count streaks, with one grace day a week.</p>
-            <ul class="arrows">
-              <li>Track daily habits and count streaks</li>
-              <li>One grace day a week</li>
-            </ul>
             <ul class="tags"><li>PYTHON</li></ul>
             <div class="proj-links">
               <a href="https://github.com/Mayurchavan2005/habit-streak-tracker" target="_blank" rel="noopener">GitHub &nearr;</a>
@@ -424,10 +393,6 @@
           <div>
             <h3>Trattoria Enzo <span class="demo-tag">DEMO</span></h3>
             <p>Demo restaurant website for a fictional Italian trattoria — menu, reviews, and a table booking form.</p>
-            <ul class="arrows">
-              <li>Menu, reviews and a table booking form</li>
-              <li>A demo — a fictional trattoria, not a real client</li>
-            </ul>
             <ul class="tags"><li>WEBSITE DEMO</li></ul>
             <div class="proj-links">
               <a class="live-link" href="https://trattoria-enzo.netlify.app/" target="_blank" rel="noopener">Live Demo &nearr;</a>
@@ -445,19 +410,19 @@
       <p class="sec-sub">Only the tools behind the projects above — nothing listed that I haven&rsquo;t used.</p>
       <div class="sec-body">
         <div class="skill-group">
-          <h3>A &mdash; LANGUAGES <span>/ the languages I write code in day to day</span></h3>
+          <h3>A &mdash; LANGUAGES</h3>
           <p class="skill-list">Python <span>&middot;</span> HTML <span>&middot;</span> CSS <span>&middot;</span> JavaScript</p>
         </div>
         <div class="skill-group">
-          <h3>B &mdash; BACKEND &amp; DATA <span>/ what the live cafe site runs on</span></h3>
+          <h3>B &mdash; BACKEND &amp; DATA</h3>
           <p class="skill-list">Supabase</p>
         </div>
         <div class="skill-group">
-          <h3>C &mdash; TOOLS <span>/ version control and publishing for every project</span></h3>
+          <h3>C &mdash; TOOLS</h3>
           <p class="skill-list">Git <span>&middot;</span> GitHub <span>&middot;</span> VS Code</p>
         </div>
         <div class="skill-group">
-          <h3>D &mdash; LEARNING NOW <span>/ what I&rsquo;m studying next</span></h3>
+          <h3>D &mdash; LEARNING NOW</h3>
           <p class="skill-list">Full-stack development</p>
         </div>
       </div>
@@ -466,7 +431,7 @@
     <!-- 04 RESEARCH & CERTIFICATIONS -->
     <section class="block" id="research">
       <p class="eyebrow"><span class="num">04</span> &mdash; RESEARCH &amp; CERTIFICATIONS</p>
-      <h2>Work that has been checked by someone else.</h2>
+      <h2>Published work.</h2>
       <p class="sec-sub">A published paper and a certification — both verifiable.</p>
       <div class="sec-body">
         <div class="entry">
@@ -491,25 +456,8 @@
       <div class="sec-body">
         <div class="entry">
           <h3>B.E. Computer Engineering</h3>
-          <p class="meta"><b>Jaihind College of Engineering, Pune.</b> Affiliated to Savitribai Phule Pune University (SPPU). Currently learning full-stack development.</p>
+          <p class="meta"><b>Jaihind College of Engineering, Pune.</b> Affiliated to Savitribai Phule Pune University (SPPU).</p>
         </div>
-      </div>
-    </section>
-
-    <!-- 06 BEYOND THE CODE -->
-    <section class="block" id="beyond">
-      <p class="eyebrow"><span class="num">06</span> &mdash; BEYOND THE CODE</p>
-      <h2>At a glance.</h2>
-      <div class="sec-body">
-        <dl class="glance">
-          <div><dt>BASED IN</dt><dd>Pune, India</dd></div>
-          <div><dt>COLLEGE</dt><dd>Jaihind College of Engineering, Pune</dd></div>
-          <div><dt>DEGREE</dt><dd>B.E. Computer Engineering, SPPU</dd></div>
-          <div><dt>EXPERIENCE</dt><dd>Manual Tester, Amazon, 2023&ndash;2024</dd></div>
-          <div><dt>FOCUS</dt><dd>Python &amp; full-stack development</dd></div>
-          <div><dt>STATUS</dt><dd>Open to internships &amp; junior roles</dd></div>
-        </dl>
-        <p class="beyond-note">Outside code, I run a YouTube channel, <b>synora</b>, about typography and how things work.</p>
       </div>
     </section>
 
@@ -530,7 +478,7 @@
 
 <footer>
   <div class="wrap">
-    <p class="colophon"><b>Designed and built by Mayur Chavan</b> &middot; HTML &amp; CSS &middot; All text set in Inter.<br>Handcrafted by me. &mdash; Mayur Rajaram Chavan, Pune, India &middot; Open to internships &amp; junior roles.</p>
+    <p class="colophon"><b>Designed and built by Mayur Chavan</b> &middot; HTML &amp; CSS &middot; All text set in Inter.</p>
   </div>
 </footer>
 
